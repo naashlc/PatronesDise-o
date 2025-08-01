@@ -1,0 +1,3 @@
+public enum SaleStatus {
+    PENDIENTE, CONFIRMADO, CANCELADO, COMPLETADO
+}
